@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://-2a05cdc3.zappy5.app
+https://example.com
 מציאה פלוס היא הבחירה החכמה לעסקים קטנים שמחפשים את הפלטפורמה הטובה ביותר למסחר אלקטרוני. מוצרים נבחרים מאליאקספרס במשלוח מהיר. התחל למכור עוד היום!
 
 ### איך זה עובד
-https://-2a05cdc3.zappy5.app/how-it-works
+https://example.com/how-it-works
 איך להקים עסק דרופשיפינג מצליח? מציאה פלוס חושפת את הסודות מאחורי פלטפורמות מסחר B2B ומכירה באמזון. כל השלבים בדרך לרווחים גדולים מחכים לך כאן!
 
 ### השראה
-https://-2a05cdc3.zappy5.app/inspiration
+https://example.com/inspiration
 מחפש השראה לעסק המסחר האלקטרוני שלך? גלה מוצרים מובילים, טרנדים חמים וסיפורי הצלחה מפלטפורמות כמו אמזון. הפוך רעיונות לרווחים עם מציאה פלוס!
 
 ### צור קשר
-https://-2a05cdc3.zappy5.app/contact
+https://example.com/contact
 מוכן להקפיץ את עסק המסחר האלקטרוני שלך? צור קשר עם צוות מציאה פלוס עוד היום לקבלת ייעוץ חינם על פלטפורמות B2B ואסטרטגיות מכירה מנצחות!
 
 ### Products
-https://-2a05cdc3.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - מציאה פלוס
 
 ### Cart
-https://-2a05cdc3.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-2a05cdc3.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-2a05cdc3.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-2a05cdc3.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-2a05cdc3.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-2a05cdc3.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - מציאה פלוס
 
 ### Category
-https://-2a05cdc3.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - מציאה פלוס
 
 ### תודה שפניתם | מציאה פלוס
-https://-2a05cdc3.zappy5.app/thank-you
+https://example.com/thank-you
 מציאה פלוס - תודה שפניתם | מציאה פלוס
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-2a05cdc3.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-2a05cdc3.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-2a05cdc3.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-2a05cdc3.zappy5.app/sitemap.xml
-- Robots: https://-2a05cdc3.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-2a05cdc3.zappy5.app/llms-full.txt
-- Products (JSON): https://-2a05cdc3.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-2a05cdc3.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

@@ -2,13 +2,13 @@
 
 An e-commerce dropshipping store that sources and sells products from AliExpress. The store aims to present and sell products online to customers, functioning as a reselling or dropshipping business model.
 
-Source: https://-2a05cdc3.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את הפלטפורמה המושלמת למסחר אלקטרוני — מציאה פלוס
 
-URL: https://-2a05cdc3.zappy5.app
+URL: https://example.com
 Description: מציאה פלוס היא הבחירה החכמה לעסקים קטנים שמחפשים את הפלטפורמה הטובה ביותר למסחר אלקטרוני. מוצרים נבחרים מאליאקספרס במשלוח מהיר. התחל למכור עוד היום!
 
 גלה את הפלטפורמה המושלמת למסחר אלקטרוני — מציאה פלוס
@@ -527,7 +527,7 @@ Description: מציאה פלוס היא הבחירה החכמה לעסקים ק�
 
 ## הפוך את העסק שלך למכונת מכירות אונליין — מציאה פלוס
 
-URL: https://-2a05cdc3.zappy5.app/how-it-works
+URL: https://example.com/how-it-works
 Description: איך להקים עסק דרופשיפינג מצליח? מציאה פלוס חושפת את הסודות מאחורי פלטפורמות מסחר B2B ומכירה באמזון. כל השלבים בדרך לרווחים גדולים מחכים לך כאן!
 
 הפוך את העסק שלך למכונת מכירות אונליין — מציאה פלוס
@@ -1021,7 +1021,7 @@ Description: איך להקים עסק דרופשיפינג מצליח? מציא�
 
 ## רעיונות סוחפים להצלחה במסחר אלקטרוני — מציאה פלוס
 
-URL: https://-2a05cdc3.zappy5.app/inspiration
+URL: https://example.com/inspiration
 Description: מחפש השראה לעסק המסחר האלקטרוני שלך? גלה מוצרים מובילים, טרנדים חמים וסיפורי הצלחה מפלטפורמות כמו אמזון. הפוך רעיונות לרווחים עם מציאה פלוס!
 
 רעיונות סוחפים להצלחה במסחר אלקטרוני — מציאה פלוס
@@ -1443,7 +1443,7 @@ Description: מחפש השראה לעסק המסחר האלקטרוני שלך? 
 
 ## דבר איתנו והתחל למכור בגדול — מציאה פלוס
 
-URL: https://-2a05cdc3.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכן להקפיץ את עסק המסחר האלקטרוני שלך? צור קשר עם צוות מציאה פלוס עוד היום לקבלת ייעוץ חינם על פלטפורמות B2B ואסטרטגיות מכירה מנצחות!
 
 דבר איתנו והתחל למכור בגדול — מציאה פלוס
@@ -1849,7 +1849,7 @@ Description: מוכן להקפיץ את עסק המסחר האלקטרוני ש�
 
 ## מוצרים
 
-URL: https://-2a05cdc3.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - מציאה פלוס
 
 מוצרים - מציאה פלוס
@@ -2108,7 +2108,7 @@ Description: המוצרים שלנו - מציאה פלוס
 
 ## עגלת קניות
 
-URL: https://-2a05cdc3.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - מציאה פלוס
@@ -2343,7 +2343,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-2a05cdc3.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - מציאה פלוס
@@ -2764,7 +2764,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-2a05cdc3.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - מציאה פלוס
@@ -3006,7 +3006,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-2a05cdc3.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - מציאה פלוס
@@ -3403,7 +3403,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-2a05cdc3.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - מציאה פלוס
@@ -3662,7 +3662,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-2a05cdc3.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - מציאה פלוס
@@ -3950,7 +3950,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-2a05cdc3.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - מציאה פלוס
 
 פרטי המוצר - מציאה פלוס
@@ -4187,7 +4187,7 @@ Description: פרטי המוצר - מציאה פלוס
 
 ## מוצרים
 
-URL: https://-2a05cdc3.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - מציאה פלוס
 
 מוצרים - מציאה פלוס
@@ -4448,7 +4448,7 @@ Description: מוצרים - מציאה פלוס
 
 ## מדיניות פרטיות
 
-URL: https://-2a05cdc3.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4727,7 +4727,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-2a05cdc3.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5015,7 +5015,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-2a05cdc3.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5322,7 +5322,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם | מציאה פלוס
 
-URL: https://-2a05cdc3.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: מציאה פלוס - תודה שפניתם | מציאה פלוס
 
 תודה שפניתם | מציאה פלוס
